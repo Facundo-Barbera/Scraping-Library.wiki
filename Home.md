@@ -2,6 +2,8 @@
 
 Welcome to the Scraping Library documentation! This library provides a set of easy-to-use functions for extracting data from websites like quotes.toscrape.com and books.toscrape.com. The library is designed to be beginner-friendly and helps users quickly get started with web scraping in Python.
 
+Note: Use the sidebar to navigate through the documentation.
+
 ## Getting started
 
 Install the package from the git repo.
