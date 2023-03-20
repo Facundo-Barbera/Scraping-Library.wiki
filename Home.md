@@ -32,7 +32,7 @@ Although this should be installed automatically if you installed the package pro
 
 This is the first implemented class to scrape quotes from [quotes.toscrape.com](https://quotes.toscrape.com/).
 
-# Usage
+## Usage
 
 To scrape quotes from [quotes.toscrape.com](https://quotes.toscrape.com/), you can use the `QuotesToScrapeScrapper` class.
 
