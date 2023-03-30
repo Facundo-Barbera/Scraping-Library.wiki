@@ -13,7 +13,7 @@ from scraping_library import QuotesToScrapeScrapper
 scrapper = QuotesToScrapeScrapper()
 quotes = scrapper.scrape()
 ```
-*Note: On previous versions, quotes where saved inside the instance of the class after scrapping. This is not the case anymore, since the scrape() function now scrapes using async.
+*Note: On previous versions, quotes where saved inside the instance of the class after scrapping. This is not the case anymore, since the scrape() function now scrapes using async.*
 
 Each quote is a dictionary which is built like this:
 
