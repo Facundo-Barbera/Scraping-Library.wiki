@@ -11,11 +11,9 @@ from scraping_library import QuotesToScrapeScrapper
 
 # Scrap quotes.toscrape.com
 scrapper = QuotesToScrapeScrapper()
-scrapper.scrape()
-
-# Get quotes
-quotes = scrapper.get_quotes()
+quotes = scrapper.scrape()
 ```
+*Note: On previous versions, quotes where saved inside the instance of the class after scrapping. This is not the case anymore, since the scrape() function now scrapes using async.
 
 Each quote is a dictionary which is built like this:
 
@@ -25,18 +23,4 @@ quote = {
     "author": "The author of the quote",
     "tags": ["a", "list", "of", "tags"]
 }
-```
-
-The `QuotesToScrapeScrapper` can also be initialized with a quote limit and a database file.
-
-```python
-from scraping_library import QuotesToScrapeScrapper
-
-# Scrap quotes.toscrape.com
-scrapper = QuotesToScrapeScrapper(max_quotes=10, database_file="data/my_database.db")
-scrapper.scrape()
-
-# Save the scrapped data to a data file
-# Default database is data/output.db
-scrapper.save_to_database()
 ```
