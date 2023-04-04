@@ -17,12 +17,7 @@ pip install .
 ```
 
 ## Dependencies
-The library requires the following dependencies:
-
-- beautifulsoup4
-- requests
-
-You can install these dependencies using the following command:
+You can install the dependencies using the following command:
 
 ```bash
 pip install -r requirements.txt
