@@ -3,23 +3,14 @@
 This is the first implemented class to scrape quotes from [quotes.toscrape.com](https://quotes.toscrape.com/).
 
 ## Usage
+### Scrape
 
-To scrape quotes from [quotes.toscrape.com](https://quotes.toscrape.com/), you can use the `QuotesToScrapeScrapper` class.
+To scrape quotes from [quotes.toscrape.com](https://quotes.toscrape.com/), you can use the `QuotesToScrape` class.
 ```python
 from scraping_library import QuotesToScrapeScrapper
 
 # Scrape quotes.toscrape.com
-scrapper = QuotesToScrapeScrapper()
-quotes = scrapper.scrape()
-```
-*Note: On previous versions, quotes where saved inside the instance of the class after scrapping. This is not the case anymore, since the scrape() function now scrapes using async.*
-
-You can also add the "verbose" parameter to the instance to show the progress:
-```python
-from scraping_library import QuotesToScrapeScrapper
-
-# Scrape quotes.toscrape.com
-scrapper = QuotesToScrapeScrapper(verbose=True)
+scrapper = QuotesToScrape()
 quotes = scrapper.scrape()
 ```
 
@@ -31,3 +22,16 @@ quote = {
     "tags": ["a", "list", "of", "tags"]
 }
 ```
+
+### Scrape Preloaded
+
+An additional function allows for scrapping with known urls, which make the scrapping process much quicker by downloading all html files at the same time. The functionality is similar to the scrape function.
+
+```python
+from scraping_library import QuotesToScrapeScrapper
+
+# Scrape quotes.toscrape.com
+scrapper = QuotesToScrape()
+quotes = scrapper.scrape_preloaded()
+```
+
